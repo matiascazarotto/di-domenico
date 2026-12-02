@@ -69,21 +69,23 @@ const Paragraph = styled('p')({
   },
 });
 
-const ParagraphText =
-  `Di Domenico descobriu sua paixão pela música eletrônica em 2019 e, desde então, vem se aprofundando no gênero e construindo uma identidade sonora única. Ao longo de cinco anos de trajetória e muitas horas de pista, desenvolveu uma percepção apurada do público, o que lhe permite transitar com naturalidade pelas vertentes do House e criar sets que equilibram calor, cadência e energia.
-Sua assinatura como DJ se estabelece na combinação entre basslines envolventes, fluidez rítmica e uma evolução constante que conduz a pista a momentos energéticos. Em 2024, essa maturidade artística o levou a criar a Freaknc, sua label underground, um projeto que nasce como extensão de seu amor pela música e que hoje se dedica à produção de eventos, podcasts mensais e lançamentos conectados às raízes da House Music.`
+// Cada item da lista vira um parágrafo separado na página.
+const Paragraphs = [
+  `DJ e produtor, Di Domenico descobriu sua paixão pela música eletrônica em 2019 e, desde então, vem desenvolvendo uma identidade sonora marcada pela fluidez, personalidade e conexão com a pista. Explorando diferentes vertentes da House Music e construindo sets que equilibram cadência e energia.`,
+  `Em 2024, fundou a Freaknc, sua label underground, como uma extensão de sua visão artística e paixão pela música. O projeto se dedica à produção de eventos, podcasts e lançamentos que valorizam a essência e a cultura da House Music.`,
+];
 
 function Biography() {
   return (
     <BiographyContainer>
       <ImageContainer>
-        <Image src="imgs/pics/bio.jpg" alt="Artist" />
+        <Image src="imgs/pics/bio.jpg" alt="Di Domenico" />
         <Title>BIOGRAFIA</Title>
       </ImageContainer>
       <TextContainer>
-        <Paragraph>
-          {ParagraphText}
-        </Paragraph>
+        {Paragraphs.map((text, index) => (
+          <Paragraph key={index}>{text}</Paragraph>
+        ))}
       </TextContainer>
     </BiographyContainer>
   );

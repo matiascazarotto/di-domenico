@@ -57,7 +57,7 @@ function SpotifySection() {
 
   return (
     <Container ref={containerRef}>
-      <LinkContainer href="https://open.spotify.com/user/12161372092?si=v5VyS3ArTASaskGxGibkAA" target="_blank" isIntersecting={isIntersecting}>
+      <LinkContainer href="https://open.spotify.com/user/12161372092?si=jqqvWq17QbO8L5ODbP4DpA&utm_source=copy-link" target="_blank" isIntersecting={isIntersecting}>
         <Image src="imgs/logo-spotify.png" alt="Spotify" />
       </LinkContainer>
     </Container>
